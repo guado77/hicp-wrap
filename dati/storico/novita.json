@@ -1,12 +1,12 @@
 {
  "prima": {
-  "DE|hicp_headline": "2026-10",
-  "EA|hicp_headline": "2026-10",
+  "DE|hicp_headline": "2026-11",
+  "EA|hicp_headline": "2026-11",
   "ES|cpi_headline": "2026-11",
   "ES|hicp_headline": "2026-11",
   "FR|cpi_headline": "2026-11",
   "FR|hicp_headline": "2026-11",
-  "IT|hicp_headline": "2026-10"
+  "IT|hicp_headline": "2026-11"
  },
  "dopo": {
   "DE|hicp_headline": "2026-11",
@@ -17,14 +17,6 @@
   "FR|hicp_headline": "2026-11",
   "IT|hicp_headline": "2026-11"
  },
- "nuovi": {
-  "DE|hicp_headline": "2026-11",
-  "EA|hicp_headline": "2026-11",
-  "IT|hicp_headline": "2026-11"
- },
- "preliminare": {
-  "DE|hicp_headline": false,
-  "EA|hicp_headline": false,
-  "IT|hicp_headline": false
- }
+ "nuovi": {},
+ "preliminare": {}
 }
