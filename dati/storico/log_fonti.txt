@@ -43,9 +43,10 @@
 [ine] IPCA9235 var. mensile hicp_energia: ultimo 2026-11
 [ine] IPCA9238 var. mensile hicp_servizi: ultimo 2026-11
 [ine] IPCA16282 var. mensile hicp_alimentari: ultimo 2026-11
-[destatis] 61111-0002: 58 righe; colonne ['PK\x03\x04\x14\x00\x08\x08\x08\x00���]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00$\x00\x00\x0061111-0002_1797890733932_de_flat.csvݝݎ\x1c�\x15���\x14��n��Tuw��V.,9? \x01Q�r�Ʀ\x03�\x18�f�(�y�\x16��\x0b\x1e(��nL�!', 'Rz��k��E�=�|��:g�������χ��ǻ�ǻ\x17\x0f�������_��}~zy|�����G���\x0f�yl�|}{\x7fw����?\x7f��o���~�����������W\x7f�ɛ?4��o�\x7f�����o', None]
+[destatis] 61111-0002: 58 righe; colonne ['PK\x03\x04\x14\x00\x08\x08\x08\x00M��]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00$\x00\x00\x0061111-0002_1797970226634_de_flat.csvݝݎ\x1c�\x15���\x14��n��Tuw��V.,9? \x01Q�r�Ʀ\x03�\x18�f�(�y�\x16��\x0b\x1e(��nL�!', 'Rz��k��E�=�|��:g�������χ��ǻ�ǻ\x17\x0f�������_��}~zy|�����G���\x0f�yl�|}{\x7fw����?\x7f��o���~�����������W\x7f�ɛ?4��o�\x7f�����o', None]
 [destatis] 61111-0002: 'NoneType' object has no attribute 'lower'
-[destatis] 61121-0002: 6 righe; colonne ['PK\x03\x04\x14\x00\x08\x08\x08\x00���]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00$\x00\x00\x0061121-0002_1797890740828_de_flat.csv՚�j�0\x14@��\x15�\x00-Hr�ƈ=\x04��-�-��kP\x12�zs� �e�{�\x17{�C?h�09)��\\�.BW}\t�\x14ˇp��W�\x7f~���4ym�U�XUk%^]\x17r�']
+[destatis] 61121-0002: 6 righe; colonne ['PK\x03\x04\x14\x00\x08\x08\x08\x00P��]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00$\x00\x00\x0061121-0002_1797970232641_de_flat.csv՚�j�0\x14@��\x15�\x00-Hr�ƈ=\x04��-�-��kP\x12�zs� �e�{�\x17{�C?h�09)��\\�.BW}\t�\x14ˇp��W�\x7f~���4ym�U�XUk%^]\x17r�']
 [destatis] 61121-0002: 'list' object has no attribute 'strip'
 ultimi mesi: {'DE|hicp_headline': '2026-11', 'EA|hicp_headline': '2026-11', 'ES|cpi_headline': '2026-11', 'ES|hicp_headline': '2026-11', 'FR|cpi_headline': '2026-11', 'FR|hicp_headline': '2026-11', 'IT|hicp_headline': '2026-11'}
 NOVITA': nessuna
+[commento] modello claude-opus-4-8.: HTTP 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiHNXuYyweJdjuKKJyK73"}
